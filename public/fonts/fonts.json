@@ -1,0 +1,7 @@
+{
+  "roles": {
+    "display": { "file": "BigShoulders-Variable.ttf", "weight": 900, "fallback": "Impact, \"Arial Narrow\", sans-serif" },
+    "stencil": { "file": "BigShouldersStencil-Variable.ttf", "weight": 900, "fallback": "Impact, \"Arial Narrow\", sans-serif" },
+    "mono": { "file": "JetBrainsMono-Variable.ttf", "weight": 700, "fallback": "\"Courier New\", monospace" }
+  }
+}

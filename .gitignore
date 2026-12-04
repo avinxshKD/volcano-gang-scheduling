@@ -1,0 +1,7 @@
+node_modules/
+dist/
+export/
+stills/
+music/.cache/
+music/track.wav
+*.log

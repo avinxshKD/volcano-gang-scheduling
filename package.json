@@ -1,0 +1,21 @@
+{
+  "name": "volcano-gang-scheduling",
+  "description": "A 22-second explainer of gang scheduling in Volcano, drawn with Canvas and rendered to MP4.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "export": "node scripts/export.mjs",
+    "still": "node scripts/still.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}
